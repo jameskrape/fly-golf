@@ -8,7 +8,7 @@ check, and one React + three.js web app that can get its data from two places:
 - **Showcase mode** (GitHub Pages): the app replays shots recorded earlier, from static JSON files.
 
 **Showcase mode replays previously computed experiment results.** It never runs, approximates or
-invents a neural decision. Every stroke on https://jameskbb.github.io/fly-golf/ was produced by the
+invents a neural decision. Every stroke on https://jameskrape.github.io/fly-golf/ was produced by the
 simulator below and written to a shot record before the page was built.
 
 ## The two modes

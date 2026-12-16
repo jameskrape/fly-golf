@@ -482,7 +482,7 @@ How it was captured:
   alone, even at 256 colours, drops the red of the eyes, the purple of the vest and the yellow of
   the flag, because they cover too few pixels to be counted.
 
-The profile page (`jameskbb/jameskbb`, `assets/fly-golf.gif`) uses the same GIF.
+The profile page (`jameskrape/jameskrape`, `assets/fly-golf.gif`) uses the same GIF.
 
 ## 2026-09-27: the back nine, 18 holes, and the first real 18-hole rounds
 

@@ -32,4 +32,4 @@ strokes a nine. can it break 100?* Hashtags, at most: #golf #science #ai
 Pinned comment, ready for the two questions that will come: *166,700 = the whole male fly CNS
 (brain + nerve cord), not just the brain. Club, aim and power are read out of the simulated activity
 by weights fitted from practice shots; the wiring itself doesn't learn, and a shuffled-wiring
-control plays about as well. github.com/jameskbb/fly-golf*
+control plays about as well. github.com/jameskrape/fly-golf*

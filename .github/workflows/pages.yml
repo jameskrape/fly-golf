@@ -1,7 +1,7 @@
 name: Pages
 
 # Builds Showcase Mode (recorded MaleCNS runs replayed in the browser, no backend) and deploys it to
-# https://jameskbb.github.io/fly-golf/. The Python simulation never runs here: the showcase JSON in
+# https://jameskrape.github.io/fly-golf/. The Python simulation never runs here: the showcase JSON in
 # apps/web/public/showcase/ is exported beforehand with `fly-golf export-showcase` and committed.
 #
 # One-time repository setting: Settings -> Pages -> Build and deployment -> Source: GitHub Actions.

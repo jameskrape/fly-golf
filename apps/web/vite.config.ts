@@ -5,7 +5,7 @@ import react from "@vitejs/plugin-react";
 // - live (default): the backend is authoritative; the dev server only proxies REST + WebSocket to it.
 // - showcase (`--mode showcase` or VITE_FLY_GOLF_MODE=showcase): the static GitHub Pages site that
 //   replays recorded runs from public/showcase/. Pages serves it from
-//   https://jameskbb.github.io/fly-golf/, so its base path is /fly-golf/ (FLY_GOLF_BASE overrides
+//   https://jameskrape.github.io/fly-golf/, so its base path is /fly-golf/ (FLY_GOLF_BASE overrides
 //   it, e.g. for a fork or a custom domain). Live development stays at /.
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, "../..", "");

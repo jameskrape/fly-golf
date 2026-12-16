@@ -1,6 +1,6 @@
 # The web demo (GitHub Pages)
 
-**URL:** https://jameskbb.github.io/fly-golf/
+**URL:** https://jameskrape.github.io/fly-golf/
 
 The web demo is Fly Golf's **Showcase Mode**: the real 3D app replaying Fly Golf rounds that were
 recorded with the full simulator. It runs entirely in the browser. There is no backend, and

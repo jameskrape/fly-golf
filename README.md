@@ -3,8 +3,8 @@
 ![FLY GOLF title card: a trained golfer fly over a dark green diagonal texture, with the subtitle Can a fruit fly break 100?](docs/screenshots/readme-title-fly-golf.png)
 
 <p align="center">
-  <a href="https://github.com/jameskbb/fly-golf/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskbb/fly-golf/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
-  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/jameskbb/fly-golf?style=for-the-badge&label=License&color=blue"></a>
+  <a href="https://github.com/jameskrape/fly-golf/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/jameskrape/fly-golf/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI"></a>
+  <a href="LICENSE"><img alt="License" src="https://img.shields.io/github/license/jameskrape/fly-golf?style=for-the-badge&label=License&color=blue"></a>
   <a href="apps/web"><img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"></a>
   <a href="apps/web"><img alt="Three.js" src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white"></a>
   <a href="#fly-golf"><img alt="Connectome" src="https://img.shields.io/badge/Connectome-MaleCNS%20v1.0-2e6b4e?style=for-the-badge"></a>
@@ -25,8 +25,8 @@ on, costs it about one to two strokes more than the front. None of this shows th
 helps: on the front nine a randomly rewired connectome and a readout of the raw senses both play
 better, and neither control has been run on the back nine yet ([details](#the-web-demo)).
 
-**[▶ Watch the Web Demo](https://jameskbb.github.io/fly-golf/)** ·
-[▶ Watch the 25-second short](https://jameskbb.github.io/fly-golf/watch.html) ·
+**[▶ Watch the Web Demo](https://jameskrape.github.io/fly-golf/)** ·
+[▶ Watch the 25-second short](https://jameskrape.github.io/fly-golf/watch.html) ·
 [How It Works](#how-it-works) · [Run It Locally](#run-it-locally) ·
 [Scientific Caveats](#scientific-caveats)
 
@@ -36,7 +36,7 @@ better, and neither control has been run on the back nine yet ([details](#the-we
 (`trained-eighteen-s07`, seed 7), played by the current trained readout (`20260917T165536Z`).
 400 ms of MaleCNS activity become a 7-iron that carries the pond and stops 4.7 ft (1.4 m) from the flag. It is the recorded
 shot replayed by the web demo in cinema mode (press F there), so no panel covers the course;
-[watch it there](https://jameskbb.github.io/fly-golf/?run=trained-eighteen-s07&shot=14) or
+[watch it there](https://jameskrape.github.io/fly-golf/?run=trained-eighteen-s07&shot=14) or
 [open the 1280×720 MP4](docs/media/trained-pond-hop-gameplay.mp4).*
 
 > **What is real, and what is not**
@@ -57,16 +57,16 @@ shot replayed by the web demo in cinema mode (press F there), so no panel covers
 
 ## The 25-second short
 
-<a href="https://jameskbb.github.io/fly-golf/watch.html">
+<a href="https://jameskrape.github.io/fly-golf/watch.html">
   <img src="apps/web/public/media/fly-golf-short-02-poster.jpg" alt="The fly at address with its 7-iron, captioned 7-IRON" width="240" align="left" hspace="18" vspace="4">
 </a>
 
-**[▶ Watch it here](https://jameskbb.github.io/fly-golf/watch.html)** (25 s, sound on): one hole,
+**[▶ Watch it here](https://jameskrape.github.io/fly-golf/watch.html)** (25 s, sound on): one hole,
 cut for a phone: the fly's readout picks a 7-iron, carries the pond to 4.7 feet, and then takes
 three putts, including a lip-out from 14 inches.
 
 Every frame is the web demo replaying the same recorded hole you can
-[open yourself](https://jameskbb.github.io/fly-golf/?run=trained-eighteen-s07&shot=14); the
+[open yourself](https://jameskrape.github.io/fly-golf/?run=trained-eighteen-s07&shot=14); the
 video adds captions, synthesized sound and speed changes, and nothing else. How it was cut, shot
 by shot, is in [social/short-02](social/short-02/README.md), together with the capture and render
 tools that rebuild it from the recorded run.
@@ -75,7 +75,7 @@ tools that rebuild it from the recorded run.
 
 ## The web demo
 
-[**jameskbb.github.io/fly-golf**](https://jameskbb.github.io/fly-golf/) is the same 3D app
+[**jameskrape.github.io/fly-golf**](https://jameskrape.github.io/fly-golf/) is the same 3D app
 replaying **recorded MaleCNS rounds**. The neural simulation was computed beforehand; the replay
 runs entirely in your browser. There is no backend, and nothing is simulated or invented on the
 page. Pick a brain and watch 18 holes one shot at a time: each hole is drawn at random from
@@ -108,7 +108,7 @@ descending-neuron activity by a readout fitted from practice. The untrained fly'
 a mid iron from everywhere and pick up every hole. The mock is not a fly and has no neurons: it
 reads the distance and lie directly, so it plays well, and it is the reference.
 
-[![The web demo at the end of a mixed trained round: the 18-hole scorecard shows the Front Nine out in 49 and The Neuropil Nine in 53, a total of 102, with a ROUND row naming the recorded round each hole was drawn from, and the verdict Round complete: 102 (+30). The trained fly did not break 100. The back nine is ground it never practised on. The brain panel shows the recorded neural telemetry of the last putt](docs/screenshots/web-demo-round-complete.png)](https://jameskbb.github.io/fly-golf/)
+[![The web demo at the end of a mixed trained round: the 18-hole scorecard shows the Front Nine out in 49 and The Neuropil Nine in 53, a total of 102, with a ROUND row naming the recorded round each hole was drawn from, and the verdict Round complete: 102 (+30). The trained fly did not break 100. The back nine is ground it never practised on. The brain panel shows the recorded neural telemetry of the last putt](docs/screenshots/web-demo-round-complete.png)](https://jameskrape.github.io/fly-golf/)
 
 *One random mix of the trained fly's recorded holes, captured as it came (every visit draws a new
 one): its 18 holes come from 9 of the ten recorded rounds, as the ROUND row shows. This mix
@@ -306,7 +306,7 @@ round, seed 7), replayed by the web app in cinema mode: shots 84 and 108 of 111.
 ends in the water 32.5 yd from the pin and costs a penalty stroke; the ball is dropped on the
 island, 19.9 yd from the pin, and the next shot, a lob wedge, finds the water too. The hole takes 8
 strokes; 18 takes 6. That round is the worst of the ten, 115 (54 out, 61 in).
-[Open the island-green shot](https://jameskbb.github.io/fly-golf/?run=trained-eighteen-s07&shot=84).*
+[Open the island-green shot](https://jameskrape.github.io/fly-golf/?run=trained-eighteen-s07&shot=84).*
 
 <details>
 <summary><strong>Open the full back-nine yardage book</strong> · bird's-eye renders and strategy for holes 10 to 18</summary>

@@ -1,6 +1,6 @@
 """Export a recorded run as a static showcase for the web app (GitHub Pages).
 
-The showcase is how https://jameskbb.github.io/fly-golf/ replays real Fly Golf rounds without the
+The showcase is how https://jameskrape.github.io/fly-golf/ replays real Fly Golf rounds without the
 Python backend. Nothing is simulated or invented here: every shot in the output is a recorded
 ShotRecord from ``runs/<run_id>/shots.jsonl``, validated, stripped of machine-local fields and
 written as browser-ready JSON. The original run is only read, never modified, and no connectome

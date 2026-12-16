@@ -70,7 +70,7 @@ Renders are deterministic: same EDL + clips + tools → byte-identical MP4 (chec
   "captions": [
     { "t0": 0.0, "t1": 2.0, "text": "I GAVE A FRUIT FLY BRAIN A *GOLF CLUB*", "style": "hook", "pos": "upper" },
     { "t0": 21.2, "t1": 25.0, "text": "Should I let it play *all 18?*", "style": "end",
-      "title": "FLY GOLF 🪰⛳", "title_t0": 22.2, "url": "github.com/jameskbb/fly-golf" }
+      "title": "FLY GOLF 🪰⛳", "title_t0": 22.2, "url": "github.com/jameskrape/fly-golf" }
   ],
   "sfx": [ { "t": 1.55, "name": "whoosh", "gain_db": -6 } ]
 }

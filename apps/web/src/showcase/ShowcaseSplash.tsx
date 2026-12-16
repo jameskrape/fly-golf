@@ -7,7 +7,7 @@ import { closeSplash, selectBrain } from "./controller";
 const WORDS: Record<number, string> = { 9: "nine", 18: "eighteen" };
 const numberWord = (n: number) => (n ? (WORDS[n] ?? String(n)) : "");
 
-export const REPO_URL = "https://github.com/jameskbb/fly-golf";
+export const REPO_URL = "https://github.com/jameskrape/fly-golf";
 
 const CLONE = `git clone ${REPO_URL}
 cd fly-golf
